@@ -1,0 +1,42 @@
+body {
+    font-family:"arial", sans-serif;
+    background-color: black;
+    color: aliceblue;
+}
+h1{
+    color: rgb(65, 148, 221);
+}
+a{
+    color: antiquewhite;
+    text-decoration: none;
+}
+a:hover{
+   color: aqua; 
+}
+ul >li{
+    font-weight: bold;
+}
+h1+p{
+    background-color: black;
+    padding: 10px;
+    border-radius: 5px;
+}
+ul li:hover{
+    color: aquamarine;
+}
+ul li:nth-child(3){
+   background-color: black;
+}
+p:not(:first-of-type){
+    text-decoration: underline;
+}
+ul li::before{
+    content: "👽🤖";
+}
+a::after{
+    content: "🌌⚔🗡🏹🔪💣";
+}
+p::first-letter{
+    font-size: 200px;
+    color: coral;
+}
